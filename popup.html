@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <style>
+    body {
+      width: 400px;
+      padding: 15px;
+      font-family: Arial, sans-serif;
+      background: #f9f9f9;
+    }
+    .header {
+      font-size: 18px;
+      font-weight: bold;
+      margin-bottom: 15px;
+      color: #065FD4;
+    }
+    .button {
+      width: 100%;
+      padding: 12px;
+      margin: 8px 0;
+      border: none;
+      border-radius: 4px;
+      font-size: 14px;
+      cursor: pointer;
+      transition: all 0.3s;
+    }
+    .delete-btn {
+      background-color: #d32f2f;
+      color: white;
+    }
+    .delete-btn:hover {
+      background-color: #b71c1c;
+    }
+    .info {
+      background-color: #e3f2fd;
+      border-left: 4px solid #065FD4;
+      padding: 10px;
+      margin: 10px 0;
+      border-radius: 3px;
+      font-size: 13px;
+      color: #333;
+    }
+    .status {
+      margin-top: 15px;
+      padding: 10px;
+      border-radius: 4px;
+      text-align: center;
+      display: none;
+    }
+    .status.success {
+      background-color: #4caf50;
+      color: white;
+      display: block;
+    }
+    .status.error {
+      background-color: #f44336;
+      color: white;
+      display: block;
+    }
+    .status.progress {
+      background-color: #2196f3;
+      color: white;
+      display: block;
+    }
+    .counter {
+      font-weight: bold;
+      margin-top: 10px;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <div class="header">🗑️ YouTube Comment Deleter</div>
+
+  <div class="info">
+    <strong>Instrucciones:</strong>
+    <ol style="margin: 8px 0; padding-left: 20px;">
+      <li>Ve a <a href="https://myactivity.google.com/page?hl=es&utm_medium=web&utm_source=youtube&page=youtube_comments" target="_blank">Mis comentarios de YouTube</a></li>
+      <li>Asegúrate de ver la lista de comentarios</li>
+      <li>Haz clic en "Iniciar borrado"</li>
+    </ol>
+  </div>
+
+  <button class="button delete-btn" id="startBtn">▶️ Iniciar borrado</button>
+  <button class="button" style="background: #666; color: white;" id="stopBtn">⏹️ Detener</button>
+
+  <div class="counter" id="counter">Comentarios borrados: 0</div>
+  <div class="status" id="status"></div>
+</body>
+
+<script src="popup.js"></script>
+</html>
